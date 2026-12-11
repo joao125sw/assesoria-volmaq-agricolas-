@@ -1,0 +1,21 @@
+VOLMAQ MÁQUINAS AGRÍCOLAS LTDA - SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página principal
+- sobre.html: página institucional
+- politica-de-privacidade.html: política de privacidade
+- termos-de-uso.html: termos de uso
+- assets/css/style.css: estilos
+- assets/img/: imagens fornecidas pelo cliente
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra index.html em um navegador.
+3. Para publicar, envie toda a pasta mantendo a mesma estrutura para sua hospedagem.
+
+Observações importantes:
+- O layout utiliza Bootstrap 5.3.3 e Bootstrap Icons por CDN; é necessária conexão com a internet para carregar esses recursos.
+- O telefone foi configurado como link de chamada e o link wa.me usa o mesmo número informado como WhatsApp. Confirme que esse número recebe mensagens pelo WhatsApp antes de publicar.
+- A Política de Privacidade é um modelo inicial. Revise as ferramentas efetivamente instaladas (Google Analytics, Google Ads/remarketing, cookies, formulários, hospedagem e terceiros) e ajuste as informações antes da publicação.
+- Confira os dados cadastrais, endereço, e-mail e telefone antes de colocar o site no ar.
+- As imagens foram fornecidas pelo cliente.
